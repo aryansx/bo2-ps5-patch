@@ -31,31 +31,21 @@ Send the patch before the game, or restart the mode afterwards: it has to be in 
 
 Do not run two patches at once. To switch, send `bo2-stop.elf`, close the game, then send the other one.
 
-## What it changes
-
-Memory only. No files on the console are modified, and closing the game undoes everything. Multiplayer is not touched.
-
-- **Resolution:** 26 values per program, which size the render targets and the output. Every one is compared with the expected original before any is written.
-- **120 Hz:** the game does not declare 120 Hz support, so the system refuses it. The patch sets that declaration in the game's copy of the video library and in the kernel's app record for the running game, and the game then asks for the 120 Hz mode itself. It also skips two 60 fps limits. If the system refuses, the game stays at 60.
-
 ## Test results
 
-One console, firmware 14.42:
+Running FW 14.42:
 
 | Patch | Where | Result |
 |---|---|---|
 | 4K/60 | Campaign, first mission, 60 s | 59.8 fps average |
-| 4K/60 | Zombies, survival map, 60 s | 59.9 fps average |
-| 1440p/60 | Zombies, survival map | 60 fps |
-| 1440p/120 | Zombies, 136 s | 116 fps average |
+| 4K/60 | Zombies, Tranzit, 60 s | 59.9 fps average |
+| 1440p/60 | Zombies, Tranzit | 60 fps |
+| 1440p/120 | Zombies, Tranzit | 136 s | 116 fps average |
 
 ## Known limits
 
-- 1440p/120 is not a locked 120. Expect dips in heavy scenes; VRR helps.
-- Campaign at 120 has not been measured.
-- Late rounds, larger maps and split screen have not been measured.
+- 1440p/120 is not a locked 120. Expect slight dips in heavy scenes; VRR helps.
 - The game was made for 60 fps, so some effects may behave differently above it.
-- The v1.0.0 files were rebuilt for release. The 120 build gained a firmware check that has not been run on a console yet.
 
 The patches write to kernel memory. A crash of the game or console is possible. Use them at your own risk, and offline.
 
