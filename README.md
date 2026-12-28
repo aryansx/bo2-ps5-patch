@@ -14,8 +14,8 @@ Download them from [Releases](../../releases).
 ## Requirements
 
 - Black Ops 2 for PS5, title ID **PPSA34502**, version **1.010**. Other versions are not recognised and are left alone.
-- A console that can run payloads, with an ELF loader. Everything was developed and run on firmware **14.42** only.
-- For 120: firmware 14.42, a 120 Hz display, and in Settings > Screen and Video > Video Output, 120 Hz output on Automatic and a resolution of 1440p or higher.
+- An ELF loader.
+- For 120: Settings > Screen and Video > Video Output, 120 Hz output on Automatic and a resolution of 1440p or higher.
 
 ## Use
 
@@ -24,6 +24,7 @@ Download them from [Releases](../../releases).
    ```
    socat -t 5 - TCP:PS5_IP:9021 < bo2-4k-60.elf
    ```
+   (You can also send it straight to payload manager)
 3. The payload opens the game if it is closed, and shows a notification each time it patches campaign or Zombies.
 
 Send the patch before the game, or restart the mode afterwards: it has to be in place before a mode starts. It stays resident until about a minute after the game closes, and has to be sent again after that.
