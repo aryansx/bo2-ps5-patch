@@ -4,9 +4,9 @@ Payloads that raise the resolution and frame rate of the PS5 version of Call of 
 
 | File | Output |
 |---|---|
-| `bo2-4k-60.elf` | 3840x2160, 60 fps |
-| `bo2-1440p-60.elf` | 2560x1440, 60 fps |
-| `bo2-1440p-120.elf` (beta) | 2560x1440, up to 120 fps on a real 120 Hz signal |
+| `bo2-patch4k60.elf` | 3840x2160, 60 fps |
+| `bo2-patch1440p60.elf` | 2560x1440, 60 fps |
+| `bo2-patch1440p120.elf` (beta) | 2560x1440, up to 120 fps on a real 120 Hz signal |
 | `bo2-stop.elf` | Stops a running patch |
 
 Download them from [Releases](../../releases).
@@ -22,9 +22,12 @@ Download them from [Releases](../../releases).
 1. Start your ELF loader.
 2. Send **one** of the patches, for example:
    ```
-   socat -t 5 - TCP:PS5_IP:9021 < bo2-4k-60.elf
+   socat -t 5 - TCP:PS5_IP:9021 < bo2-patch4k60.elf
    ```
-   (You can also send it straight to payload manager)
+   (You can also send it straight to payload manager, or add this link under Settings > Manage Sources > Add Source)
+   ```
+   https://raw.githubusercontent.com/aryansx/bo2-ps5-patch/main/repo.json
+   ```
 3. The payload opens the game if it is closed, and shows a notification each time it patches campaign or Zombies.
 
 Send the patch before the game, or restart the mode afterwards: it has to be in place before a mode starts. It stays resident until about a minute after the game closes, and has to be sent again after that.
@@ -40,7 +43,7 @@ Running FW 14.42:
 | 4K/60 | Campaign, first mission, 60 s | 59.8 fps average |
 | 4K/60 | Zombies, Tranzit, 60 s | 59.9 fps average |
 | 1440p/60 | Zombies, Tranzit | 60 fps |
-| 1440p/120 | Zombies, Tranzit | 136 s | 116 fps average |
+| 1440p/120 | Zombies, Tranzit, 136 s | 116 fps average |
 
 ## Known limits
 
