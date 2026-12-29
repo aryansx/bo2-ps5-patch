@@ -1,6 +1,6 @@
-# Black Ops 2 PS5 4K/60 1440/120 Patch
+# Black Ops 2 (BO2) PS5 4K/60 1440/120 Patch
 
-Payloads that raise the resolution and frame rate of the PS5 version of Call of Duty: Black Ops 2, in campaign and Zombies, on a homebrew-enabled console.
+Payloads that raise the resolution and frame rate of the PS5 version of Call of Duty: Black Ops 2, in campaign and Zombies, for jailbroken PS5 consoles.
 
 | File | Output |
 |---|---|
